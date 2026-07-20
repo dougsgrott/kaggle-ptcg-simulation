@@ -16,6 +16,7 @@ ptcg-play = "ptcg_sim.cli:main"
 ptcg-build-submission = "ptcg_sim.submission.cli:main"
 ptcg-bench = "ptcg_sim.bench.cli:bench_main"
 ptcg-compare = "ptcg_sim.bench.cli:compare_main"
+ptcg-deck-bench = "ptcg_sim.decks_cli:main"
 
 [build-system]
 requires = ["hatchling"]
